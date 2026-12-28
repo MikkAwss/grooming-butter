@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Главная: пробный макет салона груминга</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant:wght@500;600&amp;family=Great+Vibes&amp;family=Mulish:wght@400;600&amp;display=swap">
+<style>
+body{margin:0;background:#FAEDC4}
+a{color:#76561E}a:hover{color:#2B1D16}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #B08D4A;outline-offset:3px}
+@keyframes rise{from{opacity:0;transform:translateY(34px)}}
+@keyframes rise2{from{opacity:0;transform:translateY(34px)}}
+@keyframes ring{from{stroke-dashoffset:1}}
+@keyframes wag{from{transform:rotate(-7deg)}to{transform:rotate(9deg)}}
+@keyframes snipA{0%,60%,100%{transform:rotate(0)}70%,90%{transform:rotate(-14deg)}80%{transform:rotate(0)}}
+@keyframes snipB{0%,60%,100%{transform:rotate(0)}70%,90%{transform:rotate(14deg)}80%{transform:rotate(0)}}
+.r{animation:rise .9s cubic-bezier(.2,.7,.2,1) backwards}
+.d1{animation-delay:.15s}.d2{animation-delay:.3s}.d3{animation-delay:.45s}
+.ring{stroke-dasharray:1;animation:ring 2s .2s ease-in-out backwards}
+.tail{transform-origin:120px 280px;animation:wag .9s ease-in-out infinite alternate}
+.sa,.sb{transform-origin:157px 20px;animation:snipA 4s ease-in-out infinite}.sb{animation-name:snipB}
+.btn{transition:transform .25s,box-shadow .25s}.btn:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(43,29,22,.22)}
+.nav{background:linear-gradient(#B08D4A,#B08D4A) 0 82%/0 1px no-repeat;transition:background-size .35s}.nav:hover,.nav[aria-current]{background-size:100% 1px}
+.pic{transition:transform .5s,box-shadow .5s}.pic:hover{transform:scale(1.025);box-shadow:0 14px 30px rgba(43,29,22,.18)}
+@supports (animation-timeline:view()){.s{animation:rise linear backwards;animation-timeline:view();animation-range:entry 0% entry 90%}}
+@media (prefers-reduced-motion:reduce){.r,.s,.ring,.tail,.sa,.sb{animation:none}.btn,.nav,.pic{transition:none}}
+@view-transition{navigation:auto}
+@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}[data-row]{animation:none!important}}
+</style>
+
+</head>
+<body>
+<div style="background: #FAEDC4; color: #2B1D16; font-family: Mulish, system-ui, sans-serif; font-size: 17px; line-height: 1.55; overflow-x: clip">
+
+<p style="margin: 0; padding: 10px 20px; background: #2B1D16; color: #FFF6DA; text-align: center; font-size: 15px; font-weight: 600">Пробный макет, не официальный сайт. Название салона вымышленное.</p>
+
+<header style="width: 100%; max-width: 1140px; margin: 0 auto; padding: 14px 20px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 32px">
+<a href="index.html" style="font-family: 'Great Vibes', cursive; font-size: 40px; line-height: 1.1; color: #2B1D16; text-decoration: none; padding: 8px 0">Силуэт</a>
+<nav aria-label="Разделы" style="display: flex; flex-wrap: wrap; gap: 0 24px; font-size: 16px">
+<a class="nav" href="index.html" aria-current="page" style="color: #2B1D16; text-decoration: none; padding: 10px 0">Главная</a>
+<a class="nav" href="services.html" style="color: #2B1D16; text-decoration: none; padding: 10px 0">Услуги и цены</a>
+<a class="nav" href="works.html" style="color: #2B1D16; text-decoration: none; padding: 10px 0">Работы</a>
+<a class="nav" href="booking.html" style="color: #2B1D16; text-decoration: none; padding: 10px 0">Запись и контакты</a>
+</nav>
+</header>
+
+<section style="max-width: 1140px; margin: 0 auto; padding: 20px 20px clamp(40px, 5vw, 72px); box-sizing: border-box; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); gap: 24px 40px; align-items: center">
+<div style="padding-bottom: 24px">
+<h1 class="r" style="margin: 0; font-family: Cormorant, Georgia, serif; font-size: clamp(44px, 6vw, 76px); line-height: 1.02; font-weight: 600; text-wrap: balance">Груминг для собак и кошек</h1>
+<p class="r d1" style="margin: 20px 0 0; font-size: 19px; max-width: 30em">Купание, стрижка и бережный уход за шерстью. Оставьте заявку, и салон подберёт удобное время.</p>
+<div class="r d2" style="margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px">
+<a class="btn" href="booking.html" style="background: #2B1D16; color: #FFF6DA; text-decoration: none; font-weight: 600; font-size: 18px; padding: 14px 28px; border-radius: 2px">Записаться</a>
+<a class="btn" href="services.html" style="color: #2B1D16; text-decoration: none; font-weight: 600; font-size: 18px; padding: 12px 26px; border: 1px solid #2B1D16; border-radius: 2px">Услуги и цены</a>
+</div>
+</div>
+<svg class="r d1" viewBox="0 0 480 580" role="img" aria-label="Рисунок: силуэт стриженого пуделя в овальной раме" style="display: block; width: 100%; max-width: 480px; height: auto; margin: 0 auto">
+<ellipse cx="240" cy="290" rx="228" ry="278" fill="#EFDCAE"></ellipse>
+<ellipse class="ring" pathLength="1" cx="240" cy="290" rx="228" ry="278" fill="none" stroke="#B08D4A" stroke-width="2.5"></ellipse>
+<ellipse class="ring" pathLength="1" cx="240" cy="290" rx="217" ry="267" fill="none" stroke="#B08D4A" stroke-width="1"></ellipse>
+<path d="M92 482h300" stroke="#B08D4A" stroke-width="1.5"></path>
+<g fill="#2B1D16">
+<g class="tail"><path d="M128 282C112 262 104 240 100 214l9-3c6 24 16 42 34 58z"></path><path d="M127 192A8.5 8.5 0 0 1 123 207A8.5 8.5 0 0 1 111 217A8.5 8.5 0 0 1 96 219A8.5 8.5 0 0 1 82 212A8.5 8.5 0 0 1 74 200A8.5 8.5 0 0 1 74 184A8.5 8.5 0 0 1 82 172A8.5 8.5 0 0 1 96 165A8.5 8.5 0 0 1 111 167A8.5 8.5 0 0 1 123 177A8.5 8.5 0 0 1 127 192z"></path></g>
+<path d="M250 262C205 258 160 256 132 272c-22 14-26 48-14 78 6 16 4 30-4 46l-10 22 16 6 16-24c12-18 26-30 32-48 26 0 60-4 92-10z"></path>
+<path d="M104 412l18 6-4 54h16q6 0 6 10h-40z"></path><path d="M133 440A8.1 8.1 0 0 1 130 454A7.3 7.3 0 0 1 121 464A6.7 6.7 0 0 1 109 466A6.9 6.9 0 0 1 98 460A7.8 7.8 0 0 1 92 447A8.2 8.2 0 0 1 92 433A7.8 7.8 0 0 1 98 420A6.9 6.9 0 0 1 109 414A6.7 6.7 0 0 1 121 416A7.3 7.3 0 0 1 130 426A8.1 8.1 0 0 1 133 440z"></path>
+<path d="M150 330c8 30 22 46 20 74l-6 68h14q6 0 6 10h-36l4-76c-8-20-22-40-26-62z"></path><path d="M185 440A8.1 8.1 0 0 1 182 454A7.3 7.3 0 0 1 173 464A6.7 6.7 0 0 1 161 466A6.9 6.9 0 0 1 150 460A7.8 7.8 0 0 1 144 447A8.2 8.2 0 0 1 144 433A7.8 7.8 0 0 1 150 420A6.9 6.9 0 0 1 161 414A6.7 6.7 0 0 1 173 416A7.3 7.3 0 0 1 182 426A8.1 8.1 0 0 1 185 440z"></path>
+<path d="M246 340h22v132h14q6 0 6 10h-42z"></path><path d="M279 438A8.4 8.4 0 0 1 276 453A7.7 7.7 0 0 1 266 463A7.0 7.0 0 0 1 254 465A7.2 7.2 0 0 1 243 458A8.1 8.1 0 0 1 236 446A8.5 8.5 0 0 1 236 430A8.1 8.1 0 0 1 243 418A7.2 7.2 0 0 1 254 411A7.0 7.0 0 0 1 266 413A7.7 7.7 0 0 1 276 423A8.4 8.4 0 0 1 279 438z"></path>
+<path d="M288 330h22v142h14q6 0 6 10h-42z"></path><path d="M321 438A8.4 8.4 0 0 1 318 453A7.7 7.7 0 0 1 308 463A7.0 7.0 0 0 1 296 465A7.2 7.2 0 0 1 285 458A8.1 8.1 0 0 1 278 446A8.5 8.5 0 0 1 278 430A8.1 8.1 0 0 1 285 418A7.2 7.2 0 0 1 296 411A7.0 7.0 0 0 1 308 413A7.7 7.7 0 0 1 318 423A8.4 8.4 0 0 1 321 438z"></path>
+<path d="M334 296A13.2 13.2 0 0 1 330 319A13.0 13.0 0 0 1 320 340A12.7 12.7 0 0 1 304 356A12.4 12.4 0 0 1 284 366A12.2 12.2 0 0 1 263 368A12.2 12.2 0 0 1 241 362A12.5 12.5 0 0 1 223 349A12.9 12.9 0 0 1 210 330A13.2 13.2 0 0 1 203 308A13.3 13.3 0 0 1 203 284A13.2 13.2 0 0 1 210 262A12.9 12.9 0 0 1 223 243A12.5 12.5 0 0 1 241 230A12.2 12.2 0 0 1 263 224A12.2 12.2 0 0 1 284 226A12.4 12.4 0 0 1 304 236A12.7 12.7 0 0 1 320 252A13.0 13.0 0 0 1 330 273A13.2 13.2 0 0 1 334 296z"></path><path d="M332 226A11.4 11.4 0 0 1 328 246A11.1 11.1 0 0 1 316 262A10.7 10.7 0 0 1 299 271A10.5 10.5 0 0 1 281 271A10.7 10.7 0 0 1 264 262A11.1 11.1 0 0 1 252 246A11.4 11.4 0 0 1 248 226A11.4 11.4 0 0 1 252 206A11.1 11.1 0 0 1 264 190A10.7 10.7 0 0 1 281 181A10.5 10.5 0 0 1 299 181A10.7 10.7 0 0 1 316 190A11.1 11.1 0 0 1 328 206A11.4 11.4 0 0 1 332 226z"></path>
+<ellipse cx="312" cy="186" rx="24" ry="34"></ellipse><path d="M318 140c20 0 30 10 44 18 18 8 36 10 42 17 4 8-2 17-12 19-22 4-44 10-70 12z"></path>
+<path d="M355 142A10.0 10.0 0 0 1 351 159A10.3 10.3 0 0 1 339 173A10.6 10.6 0 0 1 322 181A10.7 10.7 0 0 1 302 181A10.6 10.6 0 0 1 285 173A10.3 10.3 0 0 1 273 159A10.0 10.0 0 0 1 269 142A10.0 10.0 0 0 1 273 125A10.3 10.3 0 0 1 285 111A10.6 10.6 0 0 1 302 103A10.7 10.7 0 0 1 322 103A10.6 10.6 0 0 1 339 111A10.3 10.3 0 0 1 351 125A10.0 10.0 0 0 1 355 142z"></path></g>
+<path d="M313 190A11.0 11.0 0 0 1 307 208A9.2 9.2 0 0 1 298 222A6.6 6.6 0 0 1 287 227A5.8 5.8 0 0 1 278 223A7.9 7.9 0 0 1 272 211A10.3 10.3 0 0 1 270 192A11.3 11.3 0 0 1 274 173A10.3 10.3 0 0 1 281 156A7.9 7.9 0 0 1 291 146A5.8 5.8 0 0 1 302 145A6.6 6.6 0 0 1 310 154A9.2 9.2 0 0 1 314 170A11.0 11.0 0 0 1 313 190z" fill="#2B1D16" stroke="#EFDCAE" stroke-width="2"></path>
+<path d="M352 165q7-6 14 0" fill="none" stroke="#EFDCAE" stroke-width="3" stroke-linecap="round"></path>
+<path d="M392 192q-16 6-30-4" fill="none" stroke="#EFDCAE" stroke-width="2" stroke-linecap="round"></path>
+<path d="M264 240q30 16 62 2" fill="none" stroke="#B08D4A" stroke-width="7" stroke-linecap="round"></path><circle cx="306" cy="256" r="7" fill="#B08D4A"></circle>
+<g fill="none" stroke="#CDB68A" stroke-width="1.8" stroke-linecap="round"><path d="M228 280q12-14 24 0M262 300q12-14 24 0M296 282q10-13 20 0M236 326q12-14 24 0M276 338q12-14 24 0M250 262q10-12 20 0M292 124q10-13 20 0M318 138q9-12 18 0M304 148q8-10 16 0M285 176q7-9 14 0M284 200q7-9 14 0M90 188q10-12 20 0M104 436q8-10 16 0M156 436q8-10 16 0M248 434q9-11 18 0M290 434q9-11 18 0"></path></g>
+</svg>
+</section>
+<section style="background: #2B1D16; color: #FFF6DA">
+<div style="max-width: 1140px; margin: 0 auto; padding: clamp(44px, 6vw, 84px) 20px; box-sizing: border-box">
+<h2 style="margin: 0; font-family: Cormorant, Georgia, serif; font-weight: 600; font-size: clamp(36px, 4.2vw, 54px); line-height: 1.1">Как проходит визит</h2>
+<svg viewBox="10 0 300 40" aria-hidden="true" style="display: block; width: 240px; height: 30px; margin: 20px 0 0"><g fill="none" stroke="#B08D4A" stroke-width="1.6" stroke-linecap="round"><path d="M10 20h108M202 20h108"></path><g class="sa"><circle cx="142" cy="12" r="6"></circle><path d="M147 15l34 13"></path></g><g class="sb"><circle cx="142" cy="28" r="6"></circle><path d="M147 25l34-13"></path></g></g></svg>
+<ol style="margin: 28px 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 28px 32px">
+<li class="s"><h3 style="margin: 0; font-family: Cormorant, Georgia, serif; font-weight: 600; font-size: 28px; color: #E3C88F">Знакомство</h3><p style="margin: 8px 0 0">Мастер осматривает шерсть и спрашивает о характере питомца и ваших пожеланиях.</p></li>
+<li class="s"><h3 style="margin: 0; font-family: Cormorant, Georgia, serif; font-weight: 600; font-size: 28px; color: #E3C88F">Купание и сушка</h3><p style="margin: 8px 0 0">Шампунь подбирают по типу шерсти, затем её сушат и вычёсывают.</p></li>
+<li class="s"><h3 style="margin: 0; font-family: Cormorant, Georgia, serif; font-weight: 600; font-size: 28px; color: #E3C88F">Стрижка</h3><p style="margin: 8px 0 0">Форму и длину согласуют с вами заранее. Когти и уши тоже приводят в порядок.</p></li>
+<li class="s"><h3 style="margin: 0; font-family: Cormorant, Georgia, serif; font-weight: 600; font-size: 28px; color: #E3C88F">Встреча</h3><p style="margin: 8px 0 0">Вы забираете питомца, а мастер подсказывает, как ухаживать за шерстью дома.</p></li>
+</ol>
+<p style="margin: 28px 0 0; font-size: 15px; color: #DCCDB4">Примерный порядок. Салон поправит его под себя.</p>
+</div>
+</section>
+<section style="background: #EFDCAE"><div class="s" style="max-width: 1140px; margin: 0 auto; padding: clamp(40px, 5vw, 68px) 20px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px">
+<h2 style="margin: 0; font-family: Cormorant, Georgia, serif; font-weight: 600; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.1">Посмотрите, что умеет салон</h2>
+<a class="btn" href="services.html" style="background: #2B1D16; color: #FFF6DA; text-decoration: none; font-weight: 600; font-size: 18px; padding: 14px 28px; border-radius: 2px">Услуги и цены</a>
+</div></section>
+
+<footer style="background: #2B1D16; color: #FFF6DA; padding: 24px 20px; text-align: center; font-size: 15px">Пробный макет, не официальный сайт. Сделан как пример, заявки не принимаются.</footer>
+</div>
+
+</body>
+</html>

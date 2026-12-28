@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Запись и контакты: пробный макет салона груминга</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant:wght@500;600&amp;family=Great+Vibes&amp;family=Mulish:wght@400;600&amp;display=swap">
+<style>
+body{margin:0;background:#FAEDC4}
+a{color:#76561E}a:hover{color:#2B1D16}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #B08D4A;outline-offset:3px}
+@keyframes rise{from{opacity:0;transform:translateY(34px)}}
+@keyframes rise2{from{opacity:0;transform:translateY(34px)}}
+@keyframes ring{from{stroke-dashoffset:1}}
+@keyframes wag{from{transform:rotate(-7deg)}to{transform:rotate(9deg)}}
+@keyframes snipA{0%,60%,100%{transform:rotate(0)}70%,90%{transform:rotate(-14deg)}80%{transform:rotate(0)}}
+@keyframes snipB{0%,60%,100%{transform:rotate(0)}70%,90%{transform:rotate(14deg)}80%{transform:rotate(0)}}
+.r{animation:rise .9s cubic-bezier(.2,.7,.2,1) backwards}
+.d1{animation-delay:.15s}.d2{animation-delay:.3s}.d3{animation-delay:.45s}
+.ring{stroke-dasharray:1;animation:ring 2s .2s ease-in-out backwards}
+.tail{transform-origin:120px 280px;animation:wag .9s ease-in-out infinite alternate}
+.sa,.sb{transform-origin:157px 20px;animation:snipA 4s ease-in-out infinite}.sb{animation-name:snipB}
+.btn{transition:transform .25s,box-shadow .25s}.btn:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(43,29,22,.22)}
+.nav{background:linear-gradient(#B08D4A,#B08D4A) 0 82%/0 1px no-repeat;transition:background-size .35s}.nav:hover,.nav[aria-current]{background-size:100% 1px}
+.pic{transition:transform .5s,box-shadow .5s}.pic:hover{transform:scale(1.025);box-shadow:0 14px 30px rgba(43,29,22,.18)}
+@supports (animation-timeline:view()){.s{animation:rise linear backwards;animation-timeline:view();animation-range:entry 0% entry 90%}}
+@media (prefers-reduced-motion:reduce){.r,.s,.ring,.tail,.sa,.sb{animation:none}.btn,.nav,.pic{transition:none}}
+@view-transition{navigation:auto}
+@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}[data-row]{animation:none!important}}
+</style>
+
+</head>
+<body>
+<div style="background: #FAEDC4; color: #2B1D16; font-family: Mulish, system-ui, sans-serif; font-size: 17px; line-height: 1.55; overflow-x: clip">
+
+<p style="margin: 0; padding: 10px 20px; background: #2B1D16; color: #FFF6DA; text-align: center; font-size: 15px; font-weight: 600">Пробный макет, не официальный сайт. Название салона вымышленное.</p>
+
+<header style="width: 100%; max-width: 1140px; margin: 0 auto; padding: 14px 20px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 32px">
+<a href="index.html" style="font-family: 'Great Vibes', cursive; font-size: 40px; line-height: 1.1; color: #2B1D16; text-decoration: none; padding: 8px 0">Силуэт</a>
+<nav aria-label="Разделы" style="display: flex; flex-wrap: wrap; gap: 0 24px; font-size: 16px">
+<a class="nav" href="index.html" style="color: #2B1D16; text-decoration: none; padding: 10px 0">Главная</a>
+<a class="nav" href="services.html" style="color: #2B1D16; text-decoration: none; padding: 10px 0">Услуги и цены</a>
+<a class="nav" href="works.html" style="color: #2B1D16; text-decoration: none; padding: 10px 0">Работы</a>
+<a class="nav" href="booking.html" aria-current="page" style="color: #2B1D16; text-decoration: none; padding: 10px 0">Запись и контакты</a>
+</nav>
+</header>
+
+<section style="max-width: 1140px; margin: 0 auto; padding: clamp(44px, 6vw, 84px) 20px; box-sizing: border-box; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); gap: 44px 64px">
+<div>
+<h1 class="r" style="margin: 0; font-family: Cormorant, Georgia, serif; font-weight: 600; font-size: clamp(36px, 4.2vw, 54px); line-height: 1.1">Запись</h1>
+<form class="r d1" style="margin-top: 24px; display: grid; gap: 16px">
+<label for="f-pet" style="display: grid; gap: 6px; font-weight: 600">Кличка и порода<input id="f-pet" type="text" required style="font: 400 17px Mulish, sans-serif; color: #2B1D16; background: #FFF6DA; min-height: 50px; padding: 0 14px; border: 1px solid #2B1D16; border-radius: 2px; box-sizing: border-box; width: 100%"></label>
+<label for="f-service" style="display: grid; gap: 6px; font-weight: 600">Услуга<select id="f-service" style="font: 400 17px Mulish, sans-serif; color: #2B1D16; background: #FFF6DA; min-height: 50px; padding: 0 14px; border: 1px solid #2B1D16; border-radius: 2px; box-sizing: border-box; width: 100%"><option>Комплексный уход</option>
+<option>Мытьё и сушка</option>
+<option>Стрижка</option>
+<option>Вычёсывание подшёрстка</option>
+<option>Стрижка когтей</option>
+<option>Первый визит щенка</option></select></label>
+<label for="f-contact" style="display: grid; gap: 6px; font-weight: 600">Телефон или Telegram<input id="f-contact" type="text" required style="font: 400 17px Mulish, sans-serif; color: #2B1D16; background: #FFF6DA; min-height: 50px; padding: 0 14px; border: 1px solid #2B1D16; border-radius: 2px; box-sizing: border-box; width: 100%"></label>
+<button class="btn" type="submit" style="font: 600 18px Mulish, sans-serif; min-height: 54px; background: #2B1D16; color: #FFF6DA; border: 0; border-radius: 2px; cursor: pointer">Отправить заявку</button>
+<p role="status" style="margin: 0; font-size: 15px">Это пример формы, она ничего не отправляет.</p>
+</form>
+</div>
+<div>
+<h2 class="r d1" style="margin: 0; font-family: Cormorant, Georgia, serif; font-weight: 600; font-size: clamp(36px, 4.2vw, 54px); line-height: 1.1">Контакты</h2>
+<dl class="r d2" style="margin: 24px 0 0; font-size: 19px">
+<div style="padding: 16px 0; border-top: 1px solid #B08D4A"><dt style="font-size: 15px">Адрес</dt><dd style="margin: 2px 0 0; font-weight: 600">[адрес салона]</dd></div>
+<div style="padding: 16px 0; border-top: 1px solid #B08D4A"><dt style="font-size: 15px">Телефон</dt><dd style="margin: 2px 0 0; font-weight: 600">[телефон салона]</dd></div>
+<div style="padding: 16px 0; border-top: 1px solid #B08D4A"><dt style="font-size: 15px">Часы работы</dt><dd style="margin: 2px 0 0; font-weight: 600">[дни и часы]</dd></div>
+<div style="padding: 16px 0; border-top: 1px solid #B08D4A; border-bottom: 1px solid #B08D4A"><dt style="font-size: 15px">Instagram</dt><dd style="margin: 2px 0 0; font-weight: 600">[ссылка на страницу]</dd></div>
+</dl>
+</div>
+</section>
+
+<footer style="background: #2B1D16; color: #FFF6DA; padding: 24px 20px; text-align: center; font-size: 15px">Пробный макет, не официальный сайт. Сделан как пример, заявки не принимаются.</footer>
+</div>
+<script>
+document.querySelector('form').addEventListener('submit', (e) => { e.preventDefault(); document.querySelector('[role=status]').textContent = 'Это макет: заявка никуда не отправлена. На настоящем сайте она придёт в салон.'; });
+</script>
+</body>
+</html>

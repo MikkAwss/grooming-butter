@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Работы: пробный макет салона груминга</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant:wght@500;600&amp;family=Great+Vibes&amp;family=Mulish:wght@400;600&amp;display=swap">
+<style>
+body{margin:0;background:#FAEDC4}
+a{color:#76561E}a:hover{color:#2B1D16}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #B08D4A;outline-offset:3px}
+@keyframes rise{from{opacity:0;transform:translateY(34px)}}
+@keyframes rise2{from{opacity:0;transform:translateY(34px)}}
+@keyframes ring{from{stroke-dashoffset:1}}
+@keyframes wag{from{transform:rotate(-7deg)}to{transform:rotate(9deg)}}
+@keyframes snipA{0%,60%,100%{transform:rotate(0)}70%,90%{transform:rotate(-14deg)}80%{transform:rotate(0)}}
+@keyframes snipB{0%,60%,100%{transform:rotate(0)}70%,90%{transform:rotate(14deg)}80%{transform:rotate(0)}}
+.r{animation:rise .9s cubic-bezier(.2,.7,.2,1) backwards}
+.d1{animation-delay:.15s}.d2{animation-delay:.3s}.d3{animation-delay:.45s}
+.ring{stroke-dasharray:1;animation:ring 2s .2s ease-in-out backwards}
+.tail{transform-origin:120px 280px;animation:wag .9s ease-in-out infinite alternate}
+.sa,.sb{transform-origin:157px 20px;animation:snipA 4s ease-in-out infinite}.sb{animation-name:snipB}
+.btn{transition:transform .25s,box-shadow .25s}.btn:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(43,29,22,.22)}
+.nav{background:linear-gradient(#B08D4A,#B08D4A) 0 82%/0 1px no-repeat;transition:background-size .35s}.nav:hover,.nav[aria-current]{background-size:100% 1px}
+.pic{transition:transform .5s,box-shadow .5s}.pic:hover{transform:scale(1.025);box-shadow:0 14px 30px rgba(43,29,22,.18)}
+@supports (animation-timeline:view()){.s{animation:rise linear backwards;animation-timeline:view();animation-range:entry 0% entry 90%}}
+@media (prefers-reduced-motion:reduce){.r,.s,.ring,.tail,.sa,.sb{animation:none}.btn,.nav,.pic{transition:none}}
+@view-transition{navigation:auto}
+@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}[data-row]{animation:none!important}}
+</style>
+
+</head>
+<body>
+<div style="background: #FAEDC4; color: #2B1D16; font-family: Mulish, system-ui, sans-serif; font-size: 17px; line-height: 1.55; overflow-x: clip">
+
+<p style="margin: 0; padding: 10px 20px; background: #2B1D16; color: #FFF6DA; text-align: center; font-size: 15px; font-weight: 600">Пробный макет, не официальный сайт. Название салона вымышленное.</p>
+
+<header style="width: 100%; max-width: 1140px; margin: 0 auto; padding: 14px 20px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 32px">
+<a href="index.html" style="font-family: 'Great Vibes', cursive; font-size: 40px; line-height: 1.1; color: #2B1D16; text-decoration: none; padding: 8px 0">Силуэт</a>
+<nav aria-label="Разделы" style="display: flex; flex-wrap: wrap; gap: 0 24px; font-size: 16px">
+<a class="nav" href="index.html" style="color: #2B1D16; text-decoration: none; padding: 10px 0">Главная</a>
+<a class="nav" href="services.html" style="color: #2B1D16; text-decoration: none; padding: 10px 0">Услуги и цены</a>
+<a class="nav" href="works.html" aria-current="page" style="color: #2B1D16; text-decoration: none; padding: 10px 0">Работы</a>
+<a class="nav" href="booking.html" style="color: #2B1D16; text-decoration: none; padding: 10px 0">Запись и контакты</a>
+</nav>
+</header>
+
+<section style="background: #EFDCAE">
+<div style="max-width: 1140px; margin: 0 auto; padding: clamp(44px, 6vw, 84px) 20px; box-sizing: border-box">
+<h1 class="r" style="margin: 0; font-family: Cormorant, Georgia, serif; font-weight: 600; font-size: clamp(36px, 4.2vw, 54px); line-height: 1.1">До и после</h1>
+<p style="margin: 12px 0 0; max-width: 36em">Здесь будут фотографии работ, которые выберет сам салон.</p>
+<div style="margin-top: 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 44px 48px">
+<figure class="s" style="margin: 0">
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+<div class="pic" style="width: 100%; aspect-ratio: 3 / 4; background: #FAEDC4; border: 1px solid #B08D4A; box-sizing: border-box; display: flex; align-items: center; justify-content: center">Фото до</div>
+<div class="pic" style="width: 100%; aspect-ratio: 3 / 4; background: #FFF6DA; border: 1px solid #B08D4A; box-sizing: border-box; display: flex; align-items: center; justify-content: center">Фото после</div>
+</div>
+<figcaption style="margin-top: 12px"><span style="display: block; font-family: Cormorant, Georgia, serif; font-weight: 600; font-size: 26px; line-height: 1.2">[кличка и порода]</span>[что сделали]</figcaption>
+</figure>
+<figure class="s" style="margin: 0">
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+<div class="pic" style="width: 100%; aspect-ratio: 3 / 4; background: #FAEDC4; border: 1px solid #B08D4A; box-sizing: border-box; display: flex; align-items: center; justify-content: center">Фото до</div>
+<div class="pic" style="width: 100%; aspect-ratio: 3 / 4; background: #FFF6DA; border: 1px solid #B08D4A; box-sizing: border-box; display: flex; align-items: center; justify-content: center">Фото после</div>
+</div>
+<figcaption style="margin-top: 12px"><span style="display: block; font-family: Cormorant, Georgia, serif; font-weight: 600; font-size: 26px; line-height: 1.2">[кличка и порода]</span>[что сделали]</figcaption>
+</figure>
+<figure class="s" style="margin: 0">
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+<div class="pic" style="width: 100%; aspect-ratio: 3 / 4; background: #FAEDC4; border: 1px solid #B08D4A; box-sizing: border-box; display: flex; align-items: center; justify-content: center">Фото до</div>
+<div class="pic" style="width: 100%; aspect-ratio: 3 / 4; background: #FFF6DA; border: 1px solid #B08D4A; box-sizing: border-box; display: flex; align-items: center; justify-content: center">Фото после</div>
+</div>
+<figcaption style="margin-top: 12px"><span style="display: block; font-family: Cormorant, Georgia, serif; font-weight: 600; font-size: 26px; line-height: 1.2">[кличка и порода]</span>[что сделали]</figcaption>
+</figure>
+<figure class="s" style="margin: 0">
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+<div class="pic" style="width: 100%; aspect-ratio: 3 / 4; background: #FAEDC4; border: 1px solid #B08D4A; box-sizing: border-box; display: flex; align-items: center; justify-content: center">Фото до</div>
+<div class="pic" style="width: 100%; aspect-ratio: 3 / 4; background: #FFF6DA; border: 1px solid #B08D4A; box-sizing: border-box; display: flex; align-items: center; justify-content: center">Фото после</div>
+</div>
+<figcaption style="margin-top: 12px"><span style="display: block; font-family: Cormorant, Georgia, serif; font-weight: 600; font-size: 26px; line-height: 1.2">[кличка и порода]</span>[что сделали]</figcaption>
+</figure>
+</div>
+</div>
+</section>
+<section style="background: #EFDCAE"><div class="s" style="max-width: 1140px; margin: 0 auto; padding: clamp(40px, 5vw, 68px) 20px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px">
+<h2 style="margin: 0; font-family: Cormorant, Georgia, serif; font-weight: 600; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.1">Хотите так же?</h2>
+<a class="btn" href="booking.html" style="background: #2B1D16; color: #FFF6DA; text-decoration: none; font-weight: 600; font-size: 18px; padding: 14px 28px; border-radius: 2px">Записаться</a>
+</div></section>
+
+<footer style="background: #2B1D16; color: #FFF6DA; padding: 24px 20px; text-align: center; font-size: 15px">Пробный макет, не официальный сайт. Сделан как пример, заявки не принимаются.</footer>
+</div>
+
+</body>
+</html>

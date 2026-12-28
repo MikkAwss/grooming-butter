@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Услуги и цены: пробный макет салона груминга</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant:wght@500;600&amp;family=Great+Vibes&amp;family=Mulish:wght@400;600&amp;display=swap">
+<style>
+body{margin:0;background:#FAEDC4}
+a{color:#76561E}a:hover{color:#2B1D16}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #B08D4A;outline-offset:3px}
+@keyframes rise{from{opacity:0;transform:translateY(34px)}}
+@keyframes rise2{from{opacity:0;transform:translateY(34px)}}
+@keyframes ring{from{stroke-dashoffset:1}}
+@keyframes wag{from{transform:rotate(-7deg)}to{transform:rotate(9deg)}}
+@keyframes snipA{0%,60%,100%{transform:rotate(0)}70%,90%{transform:rotate(-14deg)}80%{transform:rotate(0)}}
+@keyframes snipB{0%,60%,100%{transform:rotate(0)}70%,90%{transform:rotate(14deg)}80%{transform:rotate(0)}}
+.r{animation:rise .9s cubic-bezier(.2,.7,.2,1) backwards}
+.d1{animation-delay:.15s}.d2{animation-delay:.3s}.d3{animation-delay:.45s}
+.ring{stroke-dasharray:1;animation:ring 2s .2s ease-in-out backwards}
+.tail{transform-origin:120px 280px;animation:wag .9s ease-in-out infinite alternate}
+.sa,.sb{transform-origin:157px 20px;animation:snipA 4s ease-in-out infinite}.sb{animation-name:snipB}
+.btn{transition:transform .25s,box-shadow .25s}.btn:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(43,29,22,.22)}
+.nav{background:linear-gradient(#B08D4A,#B08D4A) 0 82%/0 1px no-repeat;transition:background-size .35s}.nav:hover,.nav[aria-current]{background-size:100% 1px}
+.pic{transition:transform .5s,box-shadow .5s}.pic:hover{transform:scale(1.025);box-shadow:0 14px 30px rgba(43,29,22,.18)}
+@supports (animation-timeline:view()){.s{animation:rise linear backwards;animation-timeline:view();animation-range:entry 0% entry 90%}}
+@media (prefers-reduced-motion:reduce){.r,.s,.ring,.tail,.sa,.sb{animation:none}.btn,.nav,.pic{transition:none}}
+@view-transition{navigation:auto}
+@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}[data-row]{animation:none!important}}
+</style>
+
+</head>
+<body>
+<div style="background: #FAEDC4; color: #2B1D16; font-family: Mulish, system-ui, sans-serif; font-size: 17px; line-height: 1.55; overflow-x: clip">
+
+<p style="margin: 0; padding: 10px 20px; background: #2B1D16; color: #FFF6DA; text-align: center; font-size: 15px; font-weight: 600">Пробный макет, не официальный сайт. Название салона вымышленное.</p>
+
+<header style="width: 100%; max-width: 1140px; margin: 0 auto; padding: 14px 20px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 32px">
+<a href="index.html" style="font-family: 'Great Vibes', cursive; font-size: 40px; line-height: 1.1; color: #2B1D16; text-decoration: none; padding: 8px 0">Силуэт</a>
+<nav aria-label="Разделы" style="display: flex; flex-wrap: wrap; gap: 0 24px; font-size: 16px">
+<a class="nav" href="index.html" style="color: #2B1D16; text-decoration: none; padding: 10px 0">Главная</a>
+<a class="nav" href="services.html" aria-current="page" style="color: #2B1D16; text-decoration: none; padding: 10px 0">Услуги и цены</a>
+<a class="nav" href="works.html" style="color: #2B1D16; text-decoration: none; padding: 10px 0">Работы</a>
+<a class="nav" href="booking.html" style="color: #2B1D16; text-decoration: none; padding: 10px 0">Запись и контакты</a>
+</nav>
+</header>
+
+<section style="background: #FFF6DA">
+<div style="max-width: 1140px; margin: 0 auto; padding: clamp(44px, 6vw, 84px) 20px; box-sizing: border-box">
+<div style="display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 20px">
+<h1 class="r" style="margin: 0; font-family: Cormorant, Georgia, serif; font-weight: 600; font-size: clamp(36px, 4.2vw, 54px); line-height: 1.1">Услуги и цены</h1>
+<div role="group" aria-label="Питомец" style="display: flex; gap: 8px">
+<button class="btn" type="button" data-pet="dog" aria-pressed="true" style="font: 600 17px Mulish, sans-serif; min-height: 48px; padding: 0 24px; border: 1px solid #2B1D16; border-radius: 2px; cursor: pointer; background: #2B1D16; color: #FFF6DA">Собаки</button>
+<button class="btn" type="button" data-pet="cat" aria-pressed="false" style="font: 600 17px Mulish, sans-serif; min-height: 48px; padding: 0 24px; border: 1px solid #2B1D16; border-radius: 2px; cursor: pointer; background: #FFF6DA; color: #2B1D16">Кошки</button>
+</div>
+</div>
+<div style="margin-top: 28px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); column-gap: 56px">
+<div data-row style="animation: rise .7s 0.00s cubic-bezier(.2,.7,.2,1) backwards; padding: 20px 0; border-top: 1px solid #B08D4A; display: flex; justify-content: space-between; gap: 20px">
+<div><h3 style="margin: 0; font-family: Cormorant, Georgia, serif; font-weight: 600; font-size: 26px; line-height: 1.25">Комплексный уход</h3><p style="margin: 6px 0 0; color: #5E4C40">Мытьё, сушка, стрижка, когти и уши за один визит.</p></div>
+<span style="flex: none; color: #76561E; font-weight: 600">[ваша цена]</span>
+</div>
+<div data-row style="animation: rise .7s 0.08s cubic-bezier(.2,.7,.2,1) backwards; padding: 20px 0; border-top: 1px solid #B08D4A; display: flex; justify-content: space-between; gap: 20px">
+<div><h3 style="margin: 0; font-family: Cormorant, Georgia, serif; font-weight: 600; font-size: 26px; line-height: 1.25">Мытьё и сушка</h3><p style="margin: 6px 0 0; color: #5E4C40">Шампунь по типу шерсти, сушка и расчёсывание.</p></div>
+<span style="flex: none; color: #76561E; font-weight: 600">[ваша цена]</span>
+</div>
+<div data-row style="animation: rise .7s 0.16s cubic-bezier(.2,.7,.2,1) backwards; padding: 20px 0; border-top: 1px solid #B08D4A; display: flex; justify-content: space-between; gap: 20px">
+<div><h3 style="margin: 0; font-family: Cormorant, Georgia, serif; font-weight: 600; font-size: 26px; line-height: 1.25">Стрижка</h3><p style="margin: 6px 0 0; color: #5E4C40">По породе или так, как удобно вам.</p></div>
+<span style="flex: none; color: #76561E; font-weight: 600">[ваша цена]</span>
+</div>
+<div data-row style="animation: rise .7s 0.24s cubic-bezier(.2,.7,.2,1) backwards; padding: 20px 0; border-top: 1px solid #B08D4A; display: flex; justify-content: space-between; gap: 20px">
+<div><h3 style="margin: 0; font-family: Cormorant, Georgia, serif; font-weight: 600; font-size: 26px; line-height: 1.25">Вычёсывание подшёрстка</h3><p style="margin: 6px 0 0; color: #5E4C40">Чтобы дома было меньше шерсти в сезон линьки.</p></div>
+<span style="flex: none; color: #76561E; font-weight: 600">[ваша цена]</span>
+</div>
+<div data-row style="animation: rise .7s 0.32s cubic-bezier(.2,.7,.2,1) backwards; padding: 20px 0; border-top: 1px solid #B08D4A; display: flex; justify-content: space-between; gap: 20px">
+<div><h3 style="margin: 0; font-family: Cormorant, Georgia, serif; font-weight: 600; font-size: 26px; line-height: 1.25">Стрижка когтей</h3><p style="margin: 6px 0 0; color: #5E4C40">Отдельно, без полного ухода.</p></div>
+<span style="flex: none; color: #76561E; font-weight: 600">[ваша цена]</span>
+</div>
+<div data-row style="animation: rise .7s 0.40s cubic-bezier(.2,.7,.2,1) backwards; padding: 20px 0; border-top: 1px solid #B08D4A; display: flex; justify-content: space-between; gap: 20px">
+<div><h3 style="margin: 0; font-family: Cormorant, Georgia, serif; font-weight: 600; font-size: 26px; line-height: 1.25">Первый визит щенка</h3><p style="margin: 6px 0 0; color: #5E4C40">Короткое знакомство со столом, водой и феном.</p></div>
+<span style="flex: none; color: #76561E; font-weight: 600">[ваша цена]</span>
+</div>
+</div>
+<p style="margin: 16px 0 0; font-size: 15px; color: #5E4C40">Список услуг примерный. Настоящие услуги и цены впишет салон.</p>
+</div>
+</section>
+<section style="background: #EFDCAE"><div class="s" style="max-width: 1140px; margin: 0 auto; padding: clamp(40px, 5vw, 68px) 20px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px">
+<h2 style="margin: 0; font-family: Cormorant, Georgia, serif; font-weight: 600; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.1">Выбрали услугу?</h2>
+<a class="btn" href="booking.html" style="background: #2B1D16; color: #FFF6DA; text-decoration: none; font-weight: 600; font-size: 18px; padding: 14px 28px; border-radius: 2px">Записаться</a>
+</div></section>
+
+<footer style="background: #2B1D16; color: #FFF6DA; padding: 24px 20px; text-align: center; font-size: 15px">Пробный макет, не официальный сайт. Сделан как пример, заявки не принимаются.</footer>
+</div>
+<script>
+{
+const data = {
+ "dog": [
+  {
+   "name": "Комплексный уход",
+   "text": "Мытьё, сушка, стрижка, когти и уши за один визит."
+  },
+  {
+   "name": "Мытьё и сушка",
+   "text": "Шампунь по типу шерсти, сушка и расчёсывание."
+  },
+  {
+   "name": "Стрижка",
+   "text": "По породе или так, как удобно вам."
+  },
+  {
+   "name": "Вычёсывание подшёрстка",
+   "text": "Чтобы дома было меньше шерсти в сезон линьки."
+  },
+  {
+   "name": "Стрижка когтей",
+   "text": "Отдельно, без полного ухода."
+  },
+  {
+   "name": "Первый визит щенка",
+   "text": "Короткое знакомство со столом, водой и феном."
+  }
+ ],
+ "cat": [
+  {
+   "name": "Комплексный уход",
+   "text": "Мытьё, сушка, вычёсывание, когти и уши."
+  },
+  {
+   "name": "Мытьё и сушка",
+   "text": "Если кошка спокойно относится к воде."
+  },
+  {
+   "name": "Стрижка",
+   "text": "Гигиеническая или по всей длине шерсти."
+  },
+  {
+   "name": "Вычёсывание",
+   "text": "Убираем подшёрсток и мелкие колтуны."
+  },
+  {
+   "name": "Стрижка когтей",
+   "text": "Отдельно, без полного ухода."
+  },
+  {
+   "name": "Удаление колтунов",
+   "text": "Аккуратно, с осмотром кожи под шерстью."
+  }
+ ]
+};
+const rows = document.querySelectorAll('[data-row]');
+const buttons = document.querySelectorAll('[data-pet]');
+buttons.forEach((b) => b.addEventListener('click', () => {
+  buttons.forEach((x) => { const on = x === b; x.setAttribute('aria-pressed', on); x.style.background = on ? '#2B1D16' : '#FFF6DA'; x.style.color = on ? '#FFF6DA' : '#2B1D16'; });
+  rows.forEach((r, i) => { const s = data[b.dataset.pet][i]; r.querySelector('h3').textContent = s.name; r.querySelector('p').textContent = s.text; r.style.animationName = b.dataset.pet === 'dog' ? 'rise' : 'rise2'; });
+}));
+}
+</script>
+</body>
+</html>
